@@ -1,0 +1,43 @@
+Instructions to build the Fibernavigator on Ubuntu
+==================================================
+
+These instructions should also be applicable to different Linux distros.
+
+Dependencies
+------------
+
+Install the wxWidgets dependencies:
+
+::
+  
+  sudo apt-get install libwxbase2.8-dev libwxbase2.8-0 wx2.8-headers libwxgtk2.8-0 libwxgtk2.8-dev
+
+Install the GLEW dependencies
+
+::
+  
+  sudo apt-get install libglew1.5 libglew1.5-dev
+
+Install Cmake to generate the Makefile for your system:
+
+::
+  
+  sudo apt-get install cmake
+
+OpenGL drivers
+--------------
+
+If you use a Nvidia card, we strongly suggest using Nvidia's closed-source drivers to run the Fibernavigator. 
+
+Building the Fibernavigator
+---------------------------
+
+- Checkout the source code.
+- Create a build directory at the same level as the source directory.
+- Go to the build directory.
+- Do ``ccmake ../src``
+- Press ``c`` for configuration, and press again.
+- If there was no error, press ``g`` to generate the build system, including the Makefiles.
+- Type ``make`` to build the application.
+
+If the build succeeds, your compiled Fibernavigator should be in the bin subdirectory.
