@@ -1,0 +1,96 @@
+Use these instructions to build the FiberNavigator on OSX (10.6 and later).
+
+CMake
+-----
+
+You will need to install CMake_, which is a cross-platform open-source build system.
+
+MacPorts
+--------
+
+MacPorts is a utility to configure, compile and install tools and programs designed for the X11 system on a Mac. This can be used to install programs which you are used to, but are normally only available on Linux. You can get MacPorts_. You should always take the time to check if the library or program you want has not been compiled natively on the Mac, because you can sometimes encounter problems when using MacPorts.
+
+You will need to install MacPorts to install and correctly compile glew. Once MacPorts is installed, you can get it by issuing the following command
+
+::
+  
+  sudo port install glew +universal
+
+Here, the "+universal" part is important if you want to compile both 32- and 64-bits builds. With the current situation of the fibernavigator (which can only be compiled in 32 bits), the dual structure of glew is needed.
+
+Configuring, compiling and using the fibernavigator on a OSX 10.6 (or later) machine
+------------------------------------------------------------------------------------
+
+By default, the compilation tools in Snow Leopard target a x64 architecture. The problem with the current version of the Fibernavigator is that it uses the 2.8.x family of wxWidgets. This version is based on the Carbon framework, which does not support 64 bits builds. Therefore, the default settings of the compiler are not correct, and will create problems when using them to install wxWidgets via MacPorts. To work around this problem, you need to do the following steps.
+
+Configure universal glew
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+If not already done, you can install the universal binaries of glew through MacPorts using 
+
+::
+  
+  sudo port install glew +universal
+
+which will compile a universal binary of glew, that can be used for 32 and 64 bits builds.
+
+Configure and build 32 bits wxWidgets
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+For the time being, the easiest solution to get the Fibernavigator running on the new MacBooks with OSX 10.6 or later is to manually compile wxWidgets, and link against this version. To do so, follow these steps. They were inspired in part by `these steps`_.
+
+#. Get the source code for wxMac_.
+#. Unpack the source in a directory of your choice.
+#. In the source folder (wxMac-2.8.12), create a subdirectory called something like build-release.
+#. Cd to this directory.
+#. Create a variable to hold the architecture type to use with the compiler using
+
+::
+  
+  arch_flags="-arch i386"
+
+..
+
+  6.1. If on OSX 10.6, configure the build using the following command
+
+::
+  
+  ../configure --with-opengl --prefix="/Users/houj2901/Documents/Utilitaires/Librairies/wxWidgets/wxMac-2.8.12/build-release/" CFLAGS="$arch_flags" CXXFLAGS="$arch_flags" CPPFLAGS="$arch_flags" LDFLAGS="$arch_flags" OBJCFLAGS="$arch_flags" OBJCXXFLAGS="$arch_flags"
+
+..
+
+  6.2. If on OSX 10.7, configure the build using:
+
+::
+  
+  ../configure --with-opengl --prefix="/Users/houj2901/Documents/Utilitaires/Librairies/wxWidgets/wxMac-2.8.12/build-release/" CFLAGS="$arch_flags" CXXFLAGS="$arch_flags" CPPFLAGS="$arch_flags" LDFLAGS="$arch_flags" OBJCFLAGS="$arch_flags" OBJCXXFLAGS="$arch_flags"  --with-macosx-sdk=/Developer/SDKs/MacOSX10.6.sdk --with-macosx-version-min=10.6
+ 
+7. Note that the "--prefix=" part is important for this setup. You should set it to the exact path where the libraries will be built. In the tested configuration, the libs stayed in the "Documents" folder of the user, since he didn't want to use them for all the system. It should also be possible to set it to "/usr/local/lib/" and do a "make install", but it hasn't been tested.
+#. Issue the "make" command. This can take between 5 and 10 minutes, depending on the machine.
+#. Once the librairies have been built, do a quick check using 
+
+::
+  
+  otool -D libwx_base_carbon-2.8.0.dylib
+
+in the build-release/lib directory. If the path written is the full path of the lib, you are ok.
+
+Configure and build the fibernavigator
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+With the wxWidgets librairies built, we can now configure and build the fibernavigator. To do so, you must 
+  
+- Clone the source repo (see the `Code page`_).
+- Create the make file or Xcode project using CMake. You can either call the ccmake command line tool, or use the CMake gui. The source directory should be set to the "src" subdirectory of your code, and the build directory should be set to the "build" subdirectory of your code.
+- When running ccmake or the CMake gui, you must make sure that
+
+  * CMAKE_OSX_ARCHITECTURES is set to i386
+  * wxWidgets_CONFIG_EXECUTABLE is set to the 'wx-config' program you generated when building wxWidgets. Normally, it should be in the "build-release" folder.
+
+- Once the variables have correctly been set, and the makefile or Xcode project has been generated, you can build the fibernavigator as usual. It should then execute normally.
+
+.. _CMake: http://www.cmake.org/cmake/resources/software.html
+.. _MacPorts: http://www.macports.org/
+.. _these steps: http://wiki.wxwidgets.org/Development:_wxMac#Building_under_10.6_Snow_Leopard
+.. _wxMac: http://prdownloads.sourceforge.net/wxwindows/wxMac-2.8.12.tar.gz
+.. _Code page: https://github.com/scilus/fibernavigator
