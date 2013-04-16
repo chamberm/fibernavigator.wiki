@@ -1,7 +1,4 @@
-Instructions to build the Fibernavigator on Ubuntu
-==================================================
-
-These instructions should also be applicable to different Linux distros.
+These instructions explain how the Fibernavigator can be built on Ubuntu. They should also be applicable to different Linux distros.
 
 Dependencies
 ------------
