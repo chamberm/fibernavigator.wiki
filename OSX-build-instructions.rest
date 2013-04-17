@@ -18,7 +18,7 @@ You will need to install MacPorts to install and correctly compile glew. Once Ma
 
 Here, the "+universal" part is important if you want to compile both 32- and 64-bits builds. With the current situation of the fibernavigator (which can only be compiled in 32 bits), the dual structure of glew is needed.
 
-Configuring, compiling and using the fibernavigator on a OSX 10.6 (or later) machine
+Configuring, compiling and using the Fibernavigator on a OSX 10.6 (or later) machine
 ------------------------------------------------------------------------------------
 
 By default, the compilation tools in Snow Leopard target a x64 architecture. The problem with the current version of the Fibernavigator is that it uses the 2.8.x family of wxWidgets. This version is based on the Carbon framework, which does not support 64 bits builds. Therefore, the default settings of the compiler are not correct, and will create problems when using them to install wxWidgets via MacPorts. To work around this problem, you need to do the following steps.
