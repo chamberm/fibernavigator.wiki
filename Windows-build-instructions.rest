@@ -48,9 +48,9 @@ Configure and build the Fibernavigator
 - If you use CMake prior to 2.8.6, everything should be detected automatically. 
 - If you run CMake 2.8.6 or later, you will need to correct the value of the 3 following variables:
 
-  + **GLEW_DLL_FOUND** should point to the "bin" subdirectory of the GLEW directory.
+  + **GLEW_DLL_FOUND** should point to the "glew32.dll" file in the "bin" subdirectory of the GLEW directory.
   + **GLEW_INCLUDE_PATH** should point to the "include" subdirectory of the GLEW directory.
-  + **GLEW_LIBRARY** should point to the "lib" subdirectory of the GLEW directory.
+  + **GLEW_LIBRARY** should point to the "glew32.lib" file in the "lib" subdirectory of the GLEW directory.
 
 - If needed, change the build-type configuration to DEBUG;release.
 - Once your solution is ready, open it with Visual Studio and compile.
