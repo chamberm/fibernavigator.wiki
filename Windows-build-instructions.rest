@@ -1,0 +1,62 @@
+Use these instructions to build the FiberNavigator on Windows (7 and later).
+
+If you want to be able to build and run the Fibernavigator from any user account on your computer (for example, if it is a shared lab computer), create a "libraries" directory on the main drive (for example, c:\) and use this directory as the top directory for all the following steps. If you want it to be accessible only for one user account, take any directory you like.
+
+CMake
+-----
+
+You will need to install CMake_, which is a cross-platform open-source build system.
+
+Configuring, compiling and using the Fibernavigator
+------------------------------------------------------------------------------------
+
+GLEW
+~~~~
+
+#. Download GLEW_.
+
+- With CMake prior to 2.8.6:
+  
+  #. Unzip the file to a common location.
+  #. The structure that is currently unzipped is not the one that is expected by the Fibernavigator cmake project, so you will need to move files around.
+  #. Under your root Glew directory, you should have the .dll and the .lib files. Move the .dll files from the bin subdirectory to the root Glew directory. Move the .lib files from the lib subdirectory to the root Glew directory.
+  #. The header (.h) files should be in a "GL" subfolder located directly beneath the Glew root directory. Move the folder "GL", which is currently under "include", to the Glew root directory.
+  #. Create an environment variable called "GLEWDIR" pointing to your root GLEW installation directory.
+  #. Add the complete Glew path(%GLEWDIR%;%GLEWDIR%\GL;) to the environment variable named "Path".
+
+- With CMake 2.8.6 and later
+  
+  #. The GLEW directory structure doesn't need remodeling, and there is no environment variable to set. Just unzip the file to a common location. You will need to configure it once running CMake.
+
+Configure and build wxWidgets
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+#. Download `wxWidgets ver. 2.8.12`_. 
+#. Unzip it to a common location.
+#. Go to your root wxWidgets directory and open the file "setup.h" located in folder : /include/wx/msw/
+#. Find the preprocessor definition "USE_GLCANVAS". It should be set to 0 by default. Set it to 1 to enable OpenGL support in wxWidgets.
+#. Open wxWidget's Visual Studio workspace (wx_dll.dsw) located in directory : build/msw. Visual Studio might ask to convert or update it to a newer version, proceed to the conversion.
+#. Select the "DLL Unicode Debug" build configuration and press the build button (ctrl+shif+b). If there is an error when trying to link with the file "wxbase28ud_odbc.lib", disregard it. It will not cause any problem later on.
+#. Do the preceding step again, this time selecting the "DLL Unicode Release" build configuration.
+#. If it wasn't already created, create the "WXWIN" environment variable. Make sure it points to your current wxWidgets installation directory.
+#. Add the complete wxWidgets library path (%WXWIN%;%WXWIN%\lib\vc_dll;) to the environment variable named "PATH".
+
+Configure and build the Fibernavigator
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Clone the source repo (see the `Code page`_).
+- Generate the Visual Studio solution using CMake. The source directory should be set to the "src" subdirectory of your code, and the build directory should be set to a "build" subdirectory that you created in your cloned repo.
+- If you use CMake prior to 2.8.6, everything should be detected automatically. 
+- If you run CMake 2.8.6 or later, you will need to correct the value of the 3 following variables:
+
+  + **GLEW_DLL_FOUND** should point to the "bin" subdirectory of the GLEW directory.
+  + **GLEW_INCLUDE_PATH** should point to the "include" subdirectory of the GLEW directory.
+  + **GLEW_LIBRARY** should point to the "lib" subdirectory of the GLEW directory.
+
+- If needed, change the build-type configuration to DEBUG;release.
+- Once your solution is ready, open it with Visual Studio and compile.
+- It should be automatically done, but if there is an error when launching the Fibernavigator about missing GLSL files, you could need to copy the "src/icons" and "src/GLSL" directories to your build directories (release, DEBUG).
+
+.. _CMake: http://www.cmake.org/cmake/resources/software.html
+.. _GLEW: http://sourceforge.net/projects/glew/files/glew/1.6.0/glew-1.6.0-win32.zip/download
+.. _wxWidgets ver. 2.8.12 : http://prdownloads.sourceforge.net/wxwindows/wxMSW-2.8.12.zip
+.. _Code page: https://github.com/scilus/fibernavigator
