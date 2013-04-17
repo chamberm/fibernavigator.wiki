@@ -1,4 +1,4 @@
-Use these instructions to build the FiberNavigator on OSX (10.6 and later).
+Use these instructions to build the Fibernavigator on OSX (10.6 and later).
 
 CMake
 -----
@@ -16,7 +16,7 @@ You will need to install MacPorts to install and correctly compile glew. Once Ma
   
   sudo port install glew +universal
 
-Here, the "+universal" part is important if you want to compile both 32- and 64-bits builds. With the current situation of the fibernavigator (which can only be compiled in 32 bits), the dual structure of glew is needed.
+Here, the "+universal" part is important if you want to compile both 32- and 64-bits builds. With the current situation of the Fibernavigator (which can only be compiled in 32 bits), the dual structure of glew is needed.
 
 Configuring, compiling and using the Fibernavigator on a OSX 10.6 (or later) machine
 ------------------------------------------------------------------------------------
@@ -75,10 +75,10 @@ For the time being, the easiest solution to get the Fibernavigator running on th
 
 in the build-release/lib directory. If the path written is the full path of the lib, you are ok.
 
-Configure and build the fibernavigator
+Configure and build the Fibernavigator
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-With the wxWidgets librairies built, we can now configure and build the fibernavigator. To do so, you must 
+With the wxWidgets librairies built, we can now configure and build the Fibernavigator. To do so, you must 
   
 - Clone the source repo (see the `Code page`_).
 - Create the make file or Xcode project using CMake. You can either call the ccmake command line tool, or use the CMake gui. The source directory should be set to the "src" subdirectory of your code, and the build directory should be set to the "build" subdirectory of your code.
@@ -87,7 +87,7 @@ With the wxWidgets librairies built, we can now configure and build the fibernav
   * CMAKE_OSX_ARCHITECTURES is set to i386
   * wxWidgets_CONFIG_EXECUTABLE is set to the 'wx-config' program you generated when building wxWidgets. Normally, it should be in the "build-release" folder.
 
-- Once the variables have correctly been set, and the makefile or Xcode project has been generated, you can build the fibernavigator as usual. It should then execute normally.
+- Once the variables have correctly been set, and the makefile or Xcode project has been generated, you can build the Fibernavigator as usual. It should then execute normally.
 
 .. _CMake: http://www.cmake.org/cmake/resources/software.html
 .. _MacPorts: http://www.macports.org/
