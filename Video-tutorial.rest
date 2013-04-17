@@ -1,0 +1,12 @@
+The following content is a video tutorial showing the basic usage of the Fibernavigator.
+
+.. image :: http://pages.usherbrooke.ca/mchamberland2/wp-content/uploads/tuto.jpg
+   :alt: Fibernavigator video tutorial title image
+   :target: http://www.youtube.com/watch?v=8X_eOB9zYU8&hd=1&hl=en
+
+Video_ (hit the CC button to add captions).
+
+Dataset_ used in the tutorial
+
+.. _Video: http://www.youtube.com/watch?v=8X_eOB9zYU8&hd=1&hl=en
+.. _Dataset: http://fibernavigator.googlecode.com/files/Data.zip
