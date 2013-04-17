@@ -38,7 +38,7 @@ Configure and build wxWidgets
 #. Select the "DLL Unicode Debug" build configuration and press the build button (ctrl+shif+b). If there is an error when trying to link with the file "wxbase28ud_odbc.lib", disregard it. It will not cause any problem later on.
 #. Do the preceding step again, this time selecting the "DLL Unicode Release" build configuration.
 #. If it wasn't already created, create the "WXWIN" environment variable. Make sure it points to your current wxWidgets installation directory.
-#. Add the complete wxWidgets library path (%WXWIN%;%WXWIN%\lib\vc_dll;) to the environment variable named "PATH".
+#. Add the complete wxWidgets library path (%WXWIN%;%WXWIN%\\lib\\vc_dll;) to the environment variable named "PATH".
 
 Configure and build the Fibernavigator
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
