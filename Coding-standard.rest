@@ -9,41 +9,7 @@ Some points are marked as MANDATORY, which indicates that the programer really s
 
 The most important point here is to use the same coding style throughout a file, and throughout a class. Even if it is not the official standard, at least a new coder will be able to orient himself if the coding style of the file / class is homogeneous.
 
-Summary of sections
--------------------
-
-- `Naming conventions`_
-
-  + `Class names`_
-  + `Method names`_
-  + `Method argument names`_
-  + `Class attribute names (data members)`_
-  + `Variable names on the stack`_
-  + `Pointer variables`_
-  + `Global definitions (defines)`_
-  + `Global constants`_
-  + `Static variables`_
-  + `Type names`_
-  + `Enumeration names and labels`_
-  + `Variables representing a collection of entities`_
-  + `C++ file names and extensions`_
-
-- `Internal file organization`_
-
-  + `Header files structure and include guards`_
-  + `Include instructions ordering`_
-  + `Class layout within a header file`_
-  + `Class layout within a source file`_
-
-- `Code formatting guidelines`_
-
-  + `Braces policy`_
-  + `Indentation, tabulation and spaces policy`_
-  + `Parenthesises`_
-  + `Template notation`_
-  + `Switch formatting`_
-  + `Alignment of declaration blocks`_
-  + `Formatting methods with multiple arguments`_
+.. contents:: **Summary of sections**
 
 Naming Conventions
 ------------------
