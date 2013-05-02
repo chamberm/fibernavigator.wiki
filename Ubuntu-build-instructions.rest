@@ -15,11 +15,20 @@ Install the GLEW dependencies
   
   sudo apt-get install libglew1.5 libglew1.5-dev
 
+
+Install the zlib dependencies:
+
+::
+  
+  sudo apt-get install  zlib1g-dev
+
+
 Install Cmake to generate the Makefile for your system:
 
 ::
   
   sudo apt-get install cmake
+
 
 OpenGL drivers
 --------------
