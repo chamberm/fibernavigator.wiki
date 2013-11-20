@@ -2,7 +2,6 @@ Since the Fibernavigator moved to git (and Github), part of the list of contribu
 
 * Alexander Wiebel
 * Alfred Anwander
-* Arnaud Boré
 * Nicolas Crête
 * Mario Hlawitschka
 * Michaël Bernier
