@@ -22,4 +22,4 @@ You can download an archive of the datasets used in the main tutorial on the `SC
 .. _Fiber statistics: http://www.youtube.com/watch?v=8X_eOB9zYU8&t=3m10s
 .. _DTI/HARDI real-time fiber tractography: http://www.youtube.com/watch?v=Kdwm7cQv5PQ
 .. _DTI/HARDI real-time fiber tractography (second link): http://www.youtube.com/watch?v=8X_eOB9zYU8&t=4m16s
-.. _SCIL's website: http://scil.dinf.usherbrooke.ca/wp-content/data/Fibernavigator_data_sample.zip
+.. _SCIL's website: http://scil.dinf.usherbrooke.ca/?page_id=822
