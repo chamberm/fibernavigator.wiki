@@ -1,3 +1,8 @@
+Various tutorials and demonstration videos are available.
+
+- Intuitive `3D navigation`_
+- Test
+
 The following content is a video tutorial showing the basic usage of the Fibernavigator.
 
 .. image :: http://pages.usherbrooke.ca/mchamberland2/wp-content/uploads/tuto.jpg
@@ -10,3 +15,4 @@ Dataset_ used in the tutorial
 
 .. _Video: http://www.youtube.com/watch?v=8X_eOB9zYU8&hd=1&hl=en
 .. _Dataset: http://fibernavigator.googlecode.com/files/Data.zip
+.. _3D navigation: http://www.youtube.com/watch?v=OXuHX8GGaBQ
