@@ -10,6 +10,11 @@ You will need to install CMake_, which is a cross-platform open-source build sys
 Configuring, compiling and using the Fibernavigator
 ------------------------------------------------------------------------------------
 
+ZLIB
+-----
+Download and install Zlib:
+http://gnuwin32.sourceforge.net/packages/zlib.htm
+
 GLEW
 ~~~~
 
