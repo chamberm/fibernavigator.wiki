@@ -5,7 +5,7 @@ Various tutorials and demonstration videos are available.
 - Interactive 3D visualization of tensor `glyphs, ODFs and maxima`_ (warning: starts with sound)
 - `Drawing tool`_ (manual pencil and eraser) and segmentation tool
 - `Tractograms and fiber visualization`_
-- `Fiber statistics`_ (mean fiber, mean value, fiber count, mean curvature, etc.) (warning: starts with sound
+- `Fiber statistics`_ (mean fiber, mean value, fiber count, mean curvature, etc.) (warning: starts with sound)
 - `DTI/HARDI real-time fiber tractography`_
 - `DTI/HARDI real-time fiber tractography (second link)`_ (warning: starts with sound)
 
