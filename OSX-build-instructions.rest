@@ -82,6 +82,13 @@ For the time being, the easiest solution to get the Fibernavigator running on th
 ::
   
   ../configure --with-opengl --prefix="/Users/houj2901/Documents/Utilitaires/Librairies/wxWidgets/wxMac-2.8.12/build-release/" CFLAGS="$arch_flags" CXXFLAGS="$arch_flags" CPPFLAGS="$arch_flags" LDFLAGS="$arch_flags" OBJCFLAGS="$arch_flags" OBJCXXFLAGS="$arch_flags"  --with-macosx-sdk=/Developer/SDKs/MacOSX10.6.sdk --with-macosx-version-min=10.6
+
+..
+  6.3 If on OSX 10.9, configure the build using:
+
+::
+
+  ../configure --with-opengl --prefix="$(pwd)" CFLAGS="$arch_flags" CXXFLAGS="$arch_flags" CPPFLAGS="$arch_flags" LDFLAGS="$arch_flags" OBJCFLAGS="$arch_flags" OBJCXXFLAGS="$arch_flags" --with-macosx-sdk=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.6.sdk/ --with-macosx-version-min=10.6
  
 7. Note that the "--prefix=" part is important for this setup. You should set it to the exact path where the libraries will be built. In the tested configuration, the libs stayed in the "Documents" folder of the user, since he didn't want to use them for all the system. It should also be possible to set it to "/usr/local/lib/" and do a "make install", but it hasn't been tested.
 #. Issue the "make" command. This can take between 5 and 10 minutes, depending on the machine.
