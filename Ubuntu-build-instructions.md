@@ -5,27 +5,19 @@ Dependencies
 
 Make sure to have a compiler installed:
 
-::
-
-  sudo apt-get install -y g++ build-essential
+    sudo apt-get install -y g++ build-essential
 
 Install the Gtk and OpenGL related dependencies:
 
-::
-
-  sudo apt-get install libgtk2.0-dev libglew1.6-dev freeglut3-dev
+    sudo apt-get install libgtk2.0-dev libglew1.6-dev freeglut3-dev
 
 Install the zlib dependency:
 
-::
-
-  sudo apt-get install  zlib1g-dev
+    sudo apt-get install  zlib1g-dev
 
 Install Cmake to generate solutions:
 
-::
-
-  sudo apt-get install cmake cmake-curses-gui
+    sudo apt-get install cmake cmake-curses-gui
 
 On Ubuntu 12.04, wxWidgets 3 is not directly available in synaptic. It needs to be compiled by hand:
 
@@ -55,29 +47,21 @@ Dependencies
 
 Install the wxWidgets dependencies:
 
-::
-  
-  sudo apt-get install libwxbase2.8-dev libwxbase2.8-0 wx2.8-headers libwxgtk2.8-0 libwxgtk2.8-dev
+    sudo apt-get install libwxbase2.8-dev libwxbase2.8-0 wx2.8-headers libwxgtk2.8-0 libwxgtk2.8-dev
 
 Install the GLEW dependencies
-
-::
   
-  sudo apt-get install libglew1.5 libglew1.5-dev
+    sudo apt-get install libglew1.5 libglew1.5-dev
 
 
 Install the zlib dependencies:
-
-::
   
-  sudo apt-get install  zlib1g-dev
+    sudo apt-get install  zlib1g-dev
 
 
 Install Cmake to generate the Makefile for your system:
-
-::
   
-  sudo apt-get install cmake
+    sudo apt-get install cmake
 
 
 OpenGL drivers
