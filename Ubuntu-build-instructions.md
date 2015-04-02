@@ -1,4 +1,4 @@
-These instructions explain how the Fibernavigator can be built on Ubuntu. They should also be applicable to different Linux distros. Those instructions must be used with the rtfmri-coloring-feature branch, which is now build on wxWidgets 3.0. If you want to build the master version, based on wxWidgets 2.8, see the instructions at the end of the page.
+These instructions explain how the Fibernavigator can be built on Ubuntu. They should also be applicable to different Linux distros. **Those instructions must be used with the rtfmri-coloring-feature branch, which is now build on wxWidgets 3.0.** If you want to build the master version, based on wxWidgets 2.8, see the instructions at the end of the page.
 
 Dependencies
 ------------
@@ -25,7 +25,7 @@ Install Cmake to generate solutions:
 
 ::
 
-  sudo apt-get install cmake cmake-ncurses-gui
+  sudo apt-get install cmake cmake-curses-gui
 
 On Ubuntu 12.04, wxWidgets 3 is not directly available in synaptic. It needs to be compiled by hand:
 
