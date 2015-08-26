@@ -1,4 +1,4 @@
-These instructions explain how the Fibernavigator can be built on Ubuntu. They should also be applicable to different Linux distros. **Those instructions must be used with the rtfmri-coloring-feature branch, which is now build on wxWidgets 3.0.** If you want to build the master version, based on wxWidgets 2.8, see the instructions at the end of the page.
+These instructions explain how the Fibernavigator can be built on Ubuntu. They should also be applicable to different Linux distros. 
 
 Dependencies
 ------------
@@ -39,31 +39,6 @@ Building the Fibernavigator
 
 -------------
 
-Old wxWidgets 2.8 instructions
-------------------------------
-
-Dependencies
-------------
-
-Install the wxWidgets dependencies:
-
-    sudo apt-get install libwxbase2.8-dev libwxbase2.8-0 wx2.8-headers libwxgtk2.8-0 libwxgtk2.8-dev
-
-Install the GLEW dependencies
-  
-    sudo apt-get install libglew1.5 libglew1.5-dev
-
-
-Install the zlib dependencies:
-  
-    sudo apt-get install  zlib1g-dev
-
-
-Install Cmake to generate the Makefile for your system:
-  
-    sudo apt-get install cmake
-
-
 OpenGL drivers
 --------------
 
@@ -77,6 +52,7 @@ Building the Fibernavigator
 - Go to the build directory.
 - Do ``ccmake ../src``
 - Press ``c`` for configuration, and press again.
+- Toggle config mode options and uncheck "BUILD_LGHTWEIGHT_GUI" to enable all features.
 - If there was no error, press ``g`` to generate the build system, including the Makefiles.
 - Type ``make`` to build the application.
 
