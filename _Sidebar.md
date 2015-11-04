@@ -2,8 +2,6 @@
 
 [Home](Home)
 
-[Tutorials](Tutorials)
-
 ---
 
 [Windows build instructions](Windows-build-instructions)
