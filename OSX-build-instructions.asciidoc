@@ -25,7 +25,7 @@ make
 Enjoy :)
 
 Using MACPORTS 
------
+
 sudo port install glew wxWidgets-3.0 cmake
  
 sudo port select wxWidgets wxWidgets-3.0
