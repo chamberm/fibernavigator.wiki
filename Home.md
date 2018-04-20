@@ -7,9 +7,9 @@ You can find some information on how to use the Fibernavigator.
 By going to the [tutorials](https://github.com/scilus/fibernavigator/wiki/Tutorials) page, you will have access to multiple video tutorials explaining various features of the tool.
 
 ### Getting the FiberNavigator
-Prebuilt releases are available for OSX and Windows systems in the [Releases](https://github.com/scilus/fibernavigator/releases) page. We highly recommend using those instead of building your own version.
+Prebuilt releases are available for Windows and Linux systems in the [Releases](https://github.com/chamberm/fibernavigator/releases) page. We highly recommend using those instead of building your own version.
 
-However, for Linux users, or if you want to compile the software yourself to get some new unreleased features, build instructions are provided. Check the links on the right to go to the correct page.
+However, for MAC and Linux users, or if you want to compile the software yourself to get some new unreleased features, build instructions are provided. Check the links on the right to go to the correct page.
 
 ### References
 If you use the FiberNavigator to produce results or figures for a paper, please make sure that you quote the following references in any publications:
